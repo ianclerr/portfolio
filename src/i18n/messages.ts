@@ -190,6 +190,13 @@ const es: Ui & { projects: ProjectText[]; experience: RoleText[] } = {
       tech: ["Astro", "Tailwind CSS", "TypeScript"],
       links: ["Demo", "Código"],
     },
+    {
+      status: "Publicado",
+      description:
+        "Página web, SEO, perfil de empresa en Google, Google Maps y Facebook para Culzoni Perforaciones, una empresa de perforación de pozos de agua en Paraguay. También armé y administré las campañas de anuncios en Meta. En tres días, las vistas pasaron de 60 a mil, y escribieron como 20 personas para hacer un pozo artesiano.",
+      tech: ["Astro", "SEO", "Google Maps", "Facebook", "Meta Ads"],
+      links: ["Demo", "Facebook", "Maps"],
+    },
   ],
   experience: [
     {
