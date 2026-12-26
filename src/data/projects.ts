@@ -54,4 +54,18 @@ export const projects: Project[] = [
       { href: "https://github.com/ianclerr/dulcesar-web", label: "Code", icon: "fab fa-github", newTab: true },
     ],
   },
+  {
+    title: "Culzoni Perforaciones",
+    status: "Live",
+    icon: "fas fa-bullhorn",
+    preview: "/previews/culzoni.jpg",
+    description:
+      "Website, SEO, Google Business Profile, Google Maps, and Facebook for Culzoni Perforaciones, a water-well drilling company in Paraguay. I also set up and managed the Meta ad campaigns. In three days, views went from 60 to 1,000, and about 20 people wrote asking for an artesian well.",
+    tech: ["Astro", "SEO", "Google Maps", "Facebook", "Meta Ads"],
+    links: [
+      { href: "https://culzoni-perforaciones.vercel.app/", label: "Demo", icon: "fas fa-external-link-alt", newTab: true },
+      { href: "https://www.facebook.com/profile.php?id=100086731211353", label: "Facebook", icon: "fab fa-facebook", newTab: true },
+      { href: "https://maps.app.goo.gl/XwmC52fs7ypzxtA9A", label: "Maps", icon: "fas fa-map-marker-alt", newTab: true },
+    ],
+  },
 ];
