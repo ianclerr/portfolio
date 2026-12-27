@@ -79,7 +79,7 @@ export const projects: Project[] = [
     links: [
       { href: "https://hidrocap-perforaciones.vercel.app/", label: "Demo", icon: "fas fa-external-link-alt", newTab: true },
       { href: "https://www.facebook.com/hidrocap.perforaciones", label: "Facebook", icon: "fab fa-facebook", newTab: true },
-      { href: "https://www.instagram.com/hidrocap.perforaciones/", label: "Instagram", icon: "fab fa-instagram", newTab: true },
+      { href: "https://www.instagram.com/hidrocap_perforaciones/", label: "Instagram", icon: "fab fa-instagram", newTab: true },
       { href: "https://maps.app.goo.gl/wVgVoSkAhdnsHi8XA", label: "Maps", icon: "fas fa-map-marker-alt", newTab: true },
     ],
   },
