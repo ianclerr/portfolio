@@ -110,7 +110,7 @@ export function terminalScript(locale: Locale) {
     { text: '<span class="terminal-output">React    Next.js    TypeScript    JavaScript    Laravel</span>', delay: 600 },
     { text: '<span class="terminal-output">MongoDB    PostgreSQL    Node.js    Python    Docker</span>', delay: 800 },
     { text: `${prompt} <span class="terminal-command">cat projects.json</span>`, delay: 1000 },
-    { text: '<span class="terminal-output">{ "mifactu": "Laravel+Flutter", "coarco": "ERP", "dulcesar": "Astro+Tailwind", "culzoni": "Web+SEO+Ads" }</span>', delay: 900 },
+    { text: '<span class="terminal-output">{ "mifactu": "Laravel+Flutter", "coarco": "ERP", "dulcesar": "Astro+Tailwind", "culzoni": "Web+SEO+Ads", "hidrocap": "Web+SEO+Maps" }</span>', delay: 900 },
     { text: `${prompt} <span class="terminal-command">echo "${t.terminalEcho}"</span>`, delay: 1200 },
     { text: `<span class="terminal-output">${t.terminalEchoOut}</span>`, delay: 800 },
     { text: `${prompt} <span class="terminal-cursor">█</span>`, delay: 0 },

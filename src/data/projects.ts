@@ -68,4 +68,19 @@ export const projects: Project[] = [
       { href: "https://maps.app.goo.gl/XwmC52fs7ypzxtA9A", label: "Maps", icon: "fas fa-map-marker-alt", newTab: true },
     ],
   },
+  {
+    title: "Hidrocap Perforaciones",
+    status: "Live",
+    icon: "fas fa-tint",
+    preview: "/previews/hidrocap.jpg",
+    description:
+      "Website, SEO, Google Business Profile, and Google Maps for Hidrocap Perforaciones, a water-well drilling company in Villa Elisa, Paraguay. The company has more than 40 years of work, more than 15,000 wells, and drills up to 130 meters across Paraguay, including the Chaco. The site also links Facebook, Instagram, and WhatsApp.",
+    tech: ["Astro", "SEO", "Google Maps", "Facebook", "Instagram"],
+    links: [
+      { href: "https://hidrocap-perforaciones.vercel.app/", label: "Demo", icon: "fas fa-external-link-alt", newTab: true },
+      { href: "https://www.facebook.com/hidrocap.perforaciones", label: "Facebook", icon: "fab fa-facebook", newTab: true },
+      { href: "https://www.instagram.com/hidrocap.perforaciones/", label: "Instagram", icon: "fab fa-instagram", newTab: true },
+      { href: "https://maps.app.goo.gl/wVgVoSkAhdnsHi8XA", label: "Maps", icon: "fas fa-map-marker-alt", newTab: true },
+    ],
+  },
 ];

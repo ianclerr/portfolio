@@ -197,6 +197,13 @@ const es: Ui & { projects: ProjectText[]; experience: RoleText[] } = {
       tech: ["Astro", "SEO", "Google Maps", "Facebook", "Meta Ads"],
       links: ["Demo", "Facebook", "Maps"],
     },
+    {
+      status: "Publicado",
+      description:
+        "Página web, SEO, perfil de empresa en Google y Google Maps para Hidrocap Perforaciones, una empresa de perforación de pozos de agua en Villa Elisa, Paraguay. La empresa tiene más de 40 años de trabajo, más de 15.000 pozos realizados y perfora hasta 130 metros en todo Paraguay, incluido el Chaco. La página también enlaza Facebook, Instagram y WhatsApp.",
+      tech: ["Astro", "SEO", "Google Maps", "Facebook", "Instagram"],
+      links: ["Demo", "Facebook", "Instagram", "Maps"],
+    },
   ],
   experience: [
     {
